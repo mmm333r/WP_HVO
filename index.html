@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HVO専門総合データベース — 水素化処理植物油の完全ガイド</title>
+<meta name="description" content="HVO（水素化処理植物油）の化学特性・国際規格・政策動向・導入実務・サプライチェーンを網羅した専門データベース。日本の環境担当者・エンジニア向け次世代燃料バイブル。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+// MathJax configuration
+window.MathJax = {
+  tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green-900: #0d2818;
+    --green-800: #153d26;
+    --green-700: #1a4f31;
+    --green-600: #1e6138;
+    --green-500: #2a7a47;
+    --green-400: #3a9a5c;
+    --green-300: #5ab87a;
+    --green-100: #e8f5ed;
+    --green-50:  #f3faf5;
+    --blue-900:  #0a1628;
+    --blue-800:  #0f2244;
+    --blue-700:  #1a3a6e;
+    --blue-600:  #1e4d94;
+    --blue-500:  #2563b8;
+    --blue-400:  #3b82d4;
+    --blue-300:  #60a5f0;
+    --blue-100:  #e6f0fb;
+    --blue-50:   #f0f6ff;
+    --gray-900:  #111827;
+    --gray-800:  #1f2937;
+    --gray-700:  #374151;
+    --gray-600:  #4b5563;
+    --gray-500:  #6b7280;
+    --gray-400:  #9ca3af;
+    --gray-300:  #d1d5db;
+    --gray-200:  #e5e7eb;
+    --gray-100:  #f3f4f6;
+    --gray-50:   #f9fafb;
+    --white:     #ffffff;
+    --accent:    #0f766e;
+    --accent-light: #ccfbf1;
+    --warn:      #b45309;
+    --warn-light: #fef3c7;
+    --sidebar-w: 260px;
+    --font-sans: 'Noto Sans JP', sans-serif;
+    --font-serif: 'Noto Serif JP', serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html { scroll-behavior: smooth; font-size: 15px; }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--gray-50);
+    color: var(--gray-800);
+    line-height: 1.75;
+    display: flex;
+    min-height: 100vh;
+  }
+
+  /* ── Sidebar ── */
+  #sidebar {
+    width: var(--sidebar-w);
+    min-width: var(--sidebar-w);
+    background: var(--white);
+    border-right: 1px solid var(--gray-200);
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+  }
+
+  .sidebar-brand {
+    padding: 20px 18px 16px;
+    border-bottom: 1px solid var(--gray-200);
+  }
+
+  .sidebar-brand-label {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--green-500);
+    margin-bottom: 4px;
+  }
+
+  .sidebar-brand-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--gray-900);
+    line-height: 1.4;
+  }
+
+  .sidebar-nav { padding: 12px 0 24px; flex: 1; }
+
+  .nav-section {
+    padding: 8px 18px 2px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gray-400);
+    margin-top: 10px;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 7px 18px;
+    font-size: 12.5px;
+    color: var(--gray-600);
+    text-decoration: none;
+    transition: all .15s;
+    border-left: 2px solid transparent;
+    line-height: 1.4;
+  }
+
+  .nav-link:hover {
+    color: var(--green-600);
+    background: var(--green-50);
+    border-left-color: var(--green-400);
+  }
+
+  .nav-link.active {
+    color: var(--green-700);
+    background: var(--green-50);
+    border-left-color: var(--green-500);
+    font-weight: 600;
+  }
+
+  .nav-link-sub {
+    padding-left: 28px;
+    font-size: 12px;
+    color: var(--gray-500);
+  }
+
+  .sidebar-footer {
+    padding: 12px 18px;
+    border-top: 1px solid var(--gray-200);
+    font-size: 10.5px;
+    color: var(--gray-400);
+  }
+
+  /* ── Main ── */
+  #main {
+    flex: 1;
+    min-width: 0;
+    padding: 0 0 80px;
+  }
+
+  /* Page header */
+  .page-header {
+    background: linear-gradient(135deg, var(--green-900) 0%, var(--blue-900) 100%);
+    padding: 48px 56px 40px;
+    border-bottom: 3px solid var(--green-500);
+  }
+
+  .page-header-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .06em;
+  }
+
+  .badge-green {
+    background: rgba(42,122,71,.35);
+    color: var(--green-300);
+    border: 1px solid rgba(90,184,122,.3);
+  }
+
+  .badge-blue {
+    background: rgba(37,99,184,.3);
+    color: var(--blue-300);
+    border: 1px solid rgba(96,165,240,.3);
+  }
+
+  .badge-gray {
+    background: rgba(107,114,128,.2);
+    color: var(--gray-400);
+    border: 1px solid rgba(107,114,128,.3);
+  }
+
+  .page-header h1 {
+    font-family: var(--font-serif);
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--white);
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+
+  .page-header-sub {
+    font-size: 13.5px;
+    color: rgba(255,255,255,.6);
+    line-height: 1.6;
+  }
+
+  /* Content area */
+  .content { padding: 0 56px; }
+
+  /* Chapter */
+  .chapter {
+    padding-top: 56px;
+    border-top: 1px solid var(--gray-200);
+    margin-top: 56px;
+  }
+
+  .chapter:first-child { border-top: none; margin-top: 0; padding-top: 48px; }
+
+  .chapter-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .chapter-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    background: var(--green-800);
+    color: var(--green-300);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 4px;
+    margin-top: 2px;
+  }
+
+  .chapter-title {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--gray-900);
+    line-height: 1.4;
+  }
+
+  .chapter-subtitle {
+    font-size: 12.5px;
+    color: var(--gray-500);
+    margin-top: 4px;
+    font-family: var(--font-mono);
+  }
+
+  /* Summary block */
+  .summary-block {
+    background: var(--blue-50);
+    border-left: 3px solid var(--blue-500);
+    border-radius: 0 4px 4px 0;
+    padding: 13px 16px;
+    margin-bottom: 24px;
+    position: relative;
+  }
+
+  .summary-block::before {
+    content: 'SUMMARY';
+    position: absolute;
+    top: -8px;
+    left: 12px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    color: var(--blue-500);
+    background: var(--blue-50);
+    padding: 0 4px;
+  }
+
+  .summary-block p {
+    font-size: 13px;
+    color: var(--blue-900);
+    line-height: 1.65;
+  }
+
+  /* Section heading */
+  .section-heading {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin: 28px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .section-heading::before {
+    content: '';
+    display: block;
+    width: 3px;
+    height: 16px;
+    background: var(--green-500);
+    border-radius: 2px;
+  }
+
+  /* Sub-heading */
+  .sub-heading {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--gray-800);
+    margin: 20px 0 10px;
+  }
+
+  /* Prose */
+  .prose {
+    font-size: 13.5px;
+    color: var(--gray-700);
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+
+  /* ── Timeline ── */
+  .timeline { position: relative; padding-left: 28px; margin-top: 8px; }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--green-400), var(--blue-400));
+    border-radius: 2px;
+  }
+
+  .timeline-item {
+    position: relative;
+    margin-bottom: 32px;
+  }
+
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -25px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid var(--green-500);
+  }
+
+  .timeline-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .timeline-card-header {
+    padding: 12px 16px;
+    background: var(--gray-50);
+    border-bottom: 1px solid var(--gray-200);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .timeline-region {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .timeline-region.eu { color: var(--blue-600); }
+  .timeline-region.us { color: #b45309; }
+  .timeline-region.jp { color: var(--green-600); }
+
+  .timeline-law {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--gray-900);
+    flex: 1;
+  }
+
+  .timeline-card-body { padding: 14px 16px; }
+
+  .policy-summary {
+    background: var(--green-50);
+    border: 1px solid var(--green-200);
+    border-radius: 4px;
+    padding: 10px 13px;
+    margin-bottom: 12px;
+    font-size: 12.5px;
+    color: var(--green-800);
+    font-weight: 500;
+  }
+
+  .formula-block {
+    background: var(--gray-900);
+    border-radius: 4px;
+    padding: 14px 16px;
+    margin: 12px 0;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    color: var(--green-300);
+    overflow-x: auto;
+  }
+
+  .formula-label {
+    font-size: 10.5px;
+    color: var(--gray-500);
+    font-family: var(--font-mono);
+    margin-bottom: 6px;
+    font-weight: 500;
+    letter-spacing: .06em;
+  }
+
+  /* ── Table ── */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    margin: 16px 0;
+  }
+
+  table.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+
+  .spec-table thead tr {
+    background: var(--gray-800);
+  }
+
+  .spec-table thead th {
+    padding: 11px 14px;
+    text-align: left;
+    color: var(--white);
+    font-weight: 600;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .spec-table thead th:first-child { color: var(--gray-300); font-weight: 400; }
+
+  .spec-table tbody tr { border-bottom: 1px solid var(--gray-100); }
+  .spec-table tbody tr:last-child { border-bottom: none; }
+  .spec-table tbody tr:hover { background: var(--gray-50); }
+
+  .spec-table td {
+    padding: 10px 14px;
+    vertical-align: top;
+    color: var(--gray-700);
+    line-height: 1.55;
+  }
+
+  .spec-table td:first-child {
+    font-weight: 600;
+    color: var(--gray-900);
+    white-space: nowrap;
+    background: var(--gray-50);
+    border-right: 1px solid var(--gray-200);
+  }
+
+  .spec-table td.hvo-col {
+    background: var(--green-50);
+    color: var(--green-800);
+    font-weight: 600;
+  }
+
+  .spec-table td.hvo-col strong { color: var(--green-700); }
+
+  /* ── OEM Checker ── */
+  .checker-wrap {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    overflow: hidden;
+    margin: 16px 0;
+  }
+
+  .checker-search {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--gray-200);
+    background: var(--gray-50);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .checker-search input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid var(--gray-300);
+    border-radius: 4px;
+    font-size: 13px;
+    font-family: var(--font-sans);
+    outline: none;
+    background: var(--white);
+    color: var(--gray-800);
+    transition: border-color .15s;
+  }
+
+  .checker-search input:focus { border-color: var(--green-500); }
+
+  .checker-search-icon {
+    color: var(--gray-400);
+    font-size: 14px;
+  }
+
+  .oem-table { width: 100%; border-collapse: collapse; }
+
+  .oem-table thead tr { background: var(--gray-100); }
+
+  .oem-table thead th {
+    padding: 9px 14px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--gray-500);
+  }
+
+  .oem-table tbody tr { border-top: 1px solid var(--gray-100); }
+  .oem-table tbody tr:hover { background: var(--gray-50); }
+
+  .oem-table td {
+    padding: 10px 14px;
+    font-size: 12.5px;
+    color: var(--gray-700);
+    vertical-align: top;
+  }
+
+  .oem-table td:first-child { font-weight: 600; color: var(--gray-900); }
+
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .status-ok {
+    background: var(--green-100);
+    color: var(--green-700);
+  }
+
+  .status-ok::before { content: '✓'; }
+
+  .no-result {
+    padding: 24px;
+    text-align: center;
+    color: var(--gray-400);
+    font-size: 13px;
+    display: none;
+  }
+
+  /* ── Admin cards ── */
+  .admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0;
+  }
+
+  .admin-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .admin-card-header {
+    padding: 10px 14px;
+    background: var(--gray-50);
+    border-bottom: 1px solid var(--gray-200);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .15s;
+  }
+
+  .admin-card-header:hover { background: var(--gray-100); }
+
+  .admin-card-law {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--gray-900);
+    flex: 1;
+  }
+
+  .admin-card-toggle {
+    font-size: 12px;
+    color: var(--gray-400);
+    transition: transform .2s;
+  }
+
+  .admin-card.open .admin-card-toggle { transform: rotate(180deg); }
+
+  .admin-card-body {
+    padding: 13px 14px;
+    font-size: 12.5px;
+    color: var(--gray-700);
+    line-height: 1.75;
+    display: none;
+  }
+
+  .admin-card.open .admin-card-body { display: block; }
+
+  .tax-highlight {
+    display: inline-block;
+    background: var(--warn-light);
+    color: var(--warn);
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-weight: 700;
+    font-size: 12px;
+  }
+
+  /* ── Tabs ── */
+  .tabs-wrap { margin: 16px 0; }
+
+  .tab-buttons {
+    display: flex;
+    border-bottom: 2px solid var(--gray-200);
+    gap: 0;
+    margin-bottom: 0;
+  }
+
+  .tab-btn {
+    padding: 9px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gray-500);
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    cursor: pointer;
+    transition: all .15s;
+    font-family: var(--font-sans);
+  }
+
+  .tab-btn:hover { color: var(--green-600); }
+
+  .tab-btn.active {
+    color: var(--green-700);
+    border-bottom-color: var(--green-500);
+  }
+
+  .tab-panel {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    padding: 20px;
+    display: none;
+  }
+
+  .tab-panel.active { display: block; }
+
+  .risk-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 700;
+    background: #fee2e2;
+    color: #991b1b;
+    margin-bottom: 10px;
+  }
+
+  .cert-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 700;
+    background: var(--blue-100);
+    color: var(--blue-700);
+    margin-bottom: 10px;
+  }
+
+  /* ── Glossary ── */
+  .glossary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 16px 0;
+  }
+
+  .glossary-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 6px;
+    padding: 14px;
+  }
+
+  .glossary-term {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--green-700);
+    margin-bottom: 6px;
+  }
+
+  .glossary-def {
+    font-size: 12.5px;
+    color: var(--gray-700);
+    line-height: 1.7;
+  }
+
+  /* ── Accordion ── */
+  .accordion { margin: 16px 0; }
+
+  .accordion-item {
+    border: 1px solid var(--gray-200);
+    border-radius: 5px;
+    margin-bottom: 6px;
+    overflow: hidden;
+    background: var(--white);
+  }
+
+  .accordion-header {
+    padding: 13px 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    user-select: none;
+    transition: background .15s;
+  }
+
+  .accordion-header:hover { background: var(--gray-50); }
+
+  .accordion-q-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--blue-600);
+    letter-spacing: .06em;
+    margin-top: 1px;
+    min-width: 14px;
+  }
+
+  .accordion-question {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gray-900);
+    flex: 1;
+    line-height: 1.5;
+  }
+
+  .accordion-icon {
+    font-size: 12px;
+    color: var(--gray-400);
+    transition: transform .2s;
+    margin-top: 2px;
+  }
+
+  .accordion-item.open .accordion-icon { transform: rotate(180deg); }
+
+  .accordion-body {
+    padding: 0 16px 14px 42px;
+    font-size: 13px;
+    color: var(--gray-700);
+    line-height: 1.8;
+    display: none;
+    border-top: 1px solid var(--gray-100);
+    padding-top: 13px;
+  }
+
+  .accordion-item.open .accordion-body { display: block; }
+
+  .answer-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--green-600);
+    letter-spacing: .06em;
+    margin-bottom: 5px;
+  }
+
+  /* ── Info box ── */
+  .info-box {
+    background: var(--green-50);
+    border: 1px solid var(--green-200);
+    border-radius: 5px;
+    padding: 12px 14px;
+    margin: 12px 0;
+    font-size: 12.5px;
+    color: var(--green-800);
+    line-height: 1.7;
+  }
+
+  .info-box strong { color: var(--green-700); }
+
+  /* ── Divider ── */
+  .section-divider {
+    height: 1px;
+    background: var(--gray-200);
+    margin: 24px 0;
+  }
+
+  /* ── Scroll top button ── */
+  #scrollTop {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 36px;
+    height: 36px;
+    background: var(--green-700);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    z-index: 200;
+    transition: background .15s;
+  }
+
+  #scrollTop:hover { background: var(--green-600); }
+  #scrollTop.visible { display: flex; }
+
+  /* ── Mobile ── */
+  #sidebar-toggle {
+    display: none;
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 300;
+    background: var(--green-800);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    font-size: 16px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  @media (max-width: 900px) {
+    body { flex-direction: column; }
+    #sidebar {
+      position: fixed;
+      left: -100%;
+      top: 0;
+      height: 100%;
+      transition: left .25s;
+      z-index: 200;
+      box-shadow: 4px 0 20px rgba(0,0,0,.15);
+    }
+    #sidebar.open { left: 0; }
+    #sidebar-toggle { display: flex; }
+    .page-header { padding: 48px 20px 32px; }
+    .content { padding: 0 20px; }
+    .admin-grid { grid-template-columns: 1fr; }
+    .glossary-grid { grid-template-columns: 1fr; }
+    #main { padding-top: 48px; }
+  }
+
+  /* flow list */
+  .flow-list { list-style: none; margin: 12px 0; }
+  .flow-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--gray-200);
+    font-size: 12.5px;
+    color: var(--gray-700);
+  }
+  .flow-list li:last-child { border-bottom: none; }
+  .flow-step {
+    min-width: 22px;
+    height: 22px;
+    background: var(--green-600);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 700;
+    margin-top: 1px;
+  }
+</style>
+</head>
+<body>
+
+<button id="sidebar-toggle" aria-label="メニューを開く">☰</button>
+
+<!-- ══ SIDEBAR ══ -->
+<nav id="sidebar" aria-label="目次">
+  <div class="sidebar-brand">
+    <div class="sidebar-brand-label">専門総合データベース</div>
+    <div class="sidebar-brand-title">HVO<br>水素化処理植物油</div>
+  </div>
+  <div class="sidebar-nav">
+    <div class="nav-section">目次</div>
+    <a class="nav-link" href="#ch1">第1章 グローバル政策・マクロ動向</a>
+    <a class="nav-link nav-link-sub" href="#ch1-eu">欧州 RED III</a>
+    <a class="nav-link nav-link-sub" href="#ch1-us">米国 IRA §45Z</a>
+    <a class="nav-link nav-link-sub" href="#ch1-jp">日本 GX推進法</a>
+    <a class="nav-link" href="#ch2">第2章 化学特性・品質規格</a>
+    <a class="nav-link nav-link-sub" href="#ch2-table">物理特性比較表</a>
+    <a class="nav-link" href="#ch3">第3章 社会実装・導入実務</a>
+    <a class="nav-link nav-link-sub" href="#ch3-oem">OEM適合チェッカー</a>
+    <a class="nav-link nav-link-sub" href="#ch3-law">法規制・行政手続き</a>
+    <a class="nav-link" href="#ch4">第4章 サプライチェーン・地政学</a>
+    <a class="nav-link nav-link-sub" href="#ch4-tabs">原料調達 / 認証制度</a>
+    <a class="nav-link" href="#ch5">第5章 用語辞典・FAQ</a>
+    <a class="nav-link nav-link-sub" href="#ch5-glossary">用語辞典</a>
+    <a class="nav-link nav-link-sub" href="#ch5-faq">よくある質問</a>
+  </div>
+  <div class="sidebar-footer">
+    最終更新：2026年6月 ／ デモ版
+  </div>
+</nav>
+
+<!-- ══ MAIN ══ -->
+<main id="main">
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="page-header-meta">
+      <span class="badge badge-green">HVO DATABASE</span>
+      <span class="badge badge-blue">EN 15940 / JIS K 2204</span>
+      <span class="badge badge-gray">2026 EDITION</span>
+    </div>
+    <h1>HVO専門総合データベース<br>水素化処理植物油の完全ガイド</h1>
+    <p class="page-header-sub">
+      グローバル政策・化学特性・導入実務・サプライチェーン・用語辞典を網羅。<br>
+      日本の環境担当者・エンジニア向け次世代燃料バイブル。
+    </p>
+  </header>
+
+  <div class="content">
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- 第1章 -->
+  <!-- ══════════════════════════════════════ -->
+  <section id="ch1" class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-num">01</div>
+      <div>
+        <div class="chapter-title">グローバル政策とマクロ動向</div>
+        <div class="chapter-subtitle">Global Policy &amp; Macro Trends</div>
+      </div>
+    </div>
+
+    <div class="summary-block">
+      <p>欧州RED IIIは2030年までに運輸部門の再生可能エネルギー比率29%を義務化。米国IRA第45Z条は2025年からGHG削減率に比例した燃料税控除を施行。日本はGX推進法のもとHVOを企業Scope 1削減の現実解として位置付けており、三極いずれも第2世代バイオ燃料への政策シフトが加速している。</p>
+    </div>
+
+    <div class="timeline">
+
+      <!-- EU -->
+      <div id="ch1-eu" class="timeline-item">
+        <div class="timeline-card">
+          <div class="timeline-card-header">
+            <span class="timeline-region eu">🇪🇺 欧州（EU）</span>
+            <span class="timeline-law">RED III — 改正再生可能エネルギー指令</span>
+            <span class="badge badge-blue">2023年施行</span>
+          </div>
+          <div class="timeline-card-body">
+            <div class="policy-summary">
+              2030年までに運輸部門の再生可能エネルギー割合を29%（またはGHG集約度14.5%削減）に引き上げることを義務化。
+            </div>
+            <p class="prose">
+              2026年現在、EU域内でのHVO・SAFの調達競争が激化している。さらに食品・飼料由来の第1世代バイオ（パーム油等）への規制が強化され、廃棄物・残渣由来の第2世代（HVO）へのシフトが法的に決定付けられている。加盟国は各国の国家エネルギー・気候計画（NECP）を通じて目標を実施する義務を負い、不達成の場合は統計的移転による補填が求められる。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- US -->
+      <div id="ch1-us" class="timeline-item">
+        <div class="timeline-card">
+          <div class="timeline-card-header">
+            <span class="timeline-region us">🇺🇸 米国</span>
+            <span class="timeline-law">IRA（インフレ抑制法）第45Z条 — クリーン燃料生産税額控除</span>
+            <span class="badge badge-gray">2025〜2027</span>
+          </div>
+          <div class="timeline-card-body">
+            <div class="policy-summary">
+              2025年1月から2027年末まで、環境価値（GHG削減率）に比例した税額控除を適用。生産者に直接帰属する「生産税額控除」として設計。
+            </div>
+            <p class="prose">
+              基礎控除額の構造は以下のとおり。インフラ・労働要件（賃金・見習い制度基準）を満たす場合に5倍の控除乗数が適用される。持続可能な航空燃料（SAF）はさらに上乗せ控除が付与される。
+            </p>
+            <div class="formula-label">基礎控除額</div>
+            <div class="formula-block">
+              陸上輸送向けHVO：$0.20/gallon（賃金・労働要件充足時：$1.00/gallon）<br>
+              SAF（持続可能な航空燃料）：最大 $1.75/gallon
+            </div>
+            <div class="formula-label">控除額の計算式（GHG削減率による変動）</div>
+            <div class="formula-block" id="formula-45z">
+              $$\text{控除額} = \text{基準額} \times \left( \frac{50 - \text{排出集約度}}{50} \right)$$
+            </div>
+            <p class="prose">
+              ここで「排出集約度」はLCA（ライフサイクル評価）に基づくCO₂eq/MJ。化石軽油の基準値50gCO₂eq/MJを下回るほど控除額が増加する。UCO由来HVOのLCA値は一般的に10〜15 gCO₂eq/MJ程度であり、高い税控除が見込まれる。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- JP -->
+      <div id="ch1-jp" class="timeline-item">
+        <div class="timeline-card">
+          <div class="timeline-card-header">
+            <span class="timeline-region jp">🇯🇵 日本</span>
+            <span class="timeline-law">グリーン成長戦略 ＆ GX推進法</span>
+            <span class="badge badge-green">2023年制定・推進中</span>
+          </div>
+          <div class="timeline-card-body">
+            <div class="policy-summary">
+              2030年までにJIS軽油規格の改定議論を推進。2050年カーボンニュートラルに向け運輸・建機部門の脱炭素化ロードマップが策定されている。
+            </div>
+            <p class="prose">
+              2026年現在のロードマップでは、化石燃料への炭素税（GX経済移行債を財源とする賦課金）の段階的導入を見据え、企業がScope 1排出量を削減するための現実的リプレイス燃料としてHVOの位置付けが急浮上している。特に建設機械・トラック事業者に対しては、車両改造不要でそのままドロップイン使用できる点が政策立案者の注目を集めている。経済産業省のGX実行会議においても、国内でのHVO供給基盤整備に向けた投資促進策の検討が進められている。
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /timeline -->
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- 第2章 -->
+  <!-- ══════════════════════════════════════ -->
+  <section id="ch2" class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-num">02</div>
+      <div>
+        <div class="chapter-title">HVOの化学的特性と品質規格</div>
+        <div class="chapter-subtitle">Chemical Properties &amp; Quality Standards — JIS K 2204 vs EN 15940</div>
+      </div>
+    </div>
+
+    <div class="summary-block">
+      <p>HVOはセタン価70〜85・硫黄分1ppm未満・芳香族分1wt%未満という、化石軽油を大幅に上回る燃料品質を持つ。密度が低く（0.770〜0.785 g/cm³）、低温流動性はブレンド比率や添加剤で調整可能。FAMEと異なり酸化安定性が極めて高く、長期備蓄にも耐える。</p>
+    </div>
+
+    <div id="ch2-table" class="table-wrap">
+      <table class="spec-table" aria-label="燃料物理特性比較表">
+        <thead>
+          <tr>
+            <th>物理特性項目</th>
+            <th>化石軽油<br><small style="font-weight:400;color:#9ca3af">JIS K 2204 2号</small></th>
+            <th>FAME（第1世代バイオ）<br><small style="font-weight:400;color:#9ca3af">B100</small></th>
+            <th>HVO（第2世代バイオ）<br><small style="font-weight:400;color:#86efac">EN 15940</small></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>主成分の化学構造</td>
+            <td>混合物（芳香族・ナフテン・パラフィン）</td>
+            <td>脂肪酸メチルエステル（酸素を含む）</td>
+            <td class="hvo-col">飽和炭化水素（パラフィン 100%）</td>
+          </tr>
+          <tr>
+            <td>セタン価</td>
+            <td>45 〜 55</td>
+            <td>50 〜 55</td>
+            <td class="hvo-col"><strong>70 〜 85</strong><br><small>燃焼効率が極めて高い</small></td>
+          </tr>
+          <tr>
+            <td>密度（at 15℃）</td>
+            <td>0.800 〜 0.840 $g/cm^3$</td>
+            <td>0.880 〜 0.890 $g/cm^3$</td>
+            <td class="hvo-col"><strong>0.770 〜 0.785 $g/cm^3$</strong><br><small>軽油規格下限未満</small></td>
+          </tr>
+          <tr>
+            <td>動粘度（at 40℃）</td>
+            <td>2.0 〜 4.0 $mm^2/s$</td>
+            <td>3.5 〜 5.0 $mm^2/s$</td>
+            <td class="hvo-col"><strong>2.0 〜 3.5 $mm^2/s$</strong><br><small>軽油と同等</small></td>
+          </tr>
+          <tr>
+            <td>低位発熱量</td>
+            <td>約 43 $MJ/kg$</td>
+            <td>約 37 $MJ/kg$</td>
+            <td class="hvo-col"><strong>約 44 $MJ/kg$</strong><br><small>質量あたりは軽油以上</small></td>
+          </tr>
+          <tr>
+            <td>硫黄分（Sulphur）</td>
+            <td>10 ppm 以下</td>
+            <td>10 ppm 以下</td>
+            <td class="hvo-col"><strong>1 ppm 未満</strong><br><small>実質ゼロ</small></td>
+          </tr>
+          <tr>
+            <td>芳香族分（Aromatics）</td>
+            <td>20 〜 30 wt%</td>
+            <td>0 wt%</td>
+            <td class="hvo-col"><strong>1 wt% 未満</strong><br><small>ススが発生しない主因</small></td>
+          </tr>
+          <tr>
+            <td>酸化安定性</td>
+            <td>高い</td>
+            <td>低い（長期保管でスラッジ化）</td>
+            <td class="hvo-col"><strong>極めて高い</strong><br><small>数年単位の備蓄が可能</small></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-box">
+      <strong>注記：密度について</strong> — HVOの密度（0.770〜0.785 g/cm³）は現行JIS K 2204の軽油規格下限（0.820 g/cm³）を下回るため、日本国内で単体販売する場合はJIS規格外品として取り扱われる。ただし欧州規格EN 15940に適合しており、軽油へのブレンド品（HVO混合軽油）としての流通は規格準拠で可能。
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- 第3章 -->
+  <!-- ══════════════════════════════════════ -->
+  <section id="ch3" class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-num">03</div>
+      <div>
+        <div class="chapter-title">社会実装と導入実務マニュアル</div>
+        <div class="chapter-subtitle">Implementation &amp; Operational Manual</div>
+      </div>
+    </div>
+
+    <div class="summary-block">
+      <p>主要日本OEMおよび建機メーカーは平成28年排出ガス規制適合車を中心にHVO100%使用を公式承認済み。導入に際しては軽油引取税（32.1円/L）の申告手続きと、消防法に基づく危険物変更届の提出が必須となる。</p>
+    </div>
+
+    <!-- OEM Checker -->
+    <div id="ch3-oem">
+      <h2 class="section-heading">OEM適合ステータスチェッカー（デモ）</h2>
+      <div class="checker-wrap">
+        <div class="checker-search">
+          <span class="checker-search-icon">🔍</span>
+          <input type="text" id="oem-search" placeholder="メーカー名・車種名・型式で検索…（例：いすゞ、ZX、プロフィア）" aria-label="OEM検索">
+        </div>
+        <table class="oem-table" id="oem-table" aria-label="OEM適合状況一覧">
+          <thead>
+            <tr>
+              <th>メーカー</th>
+              <th>対象車種・機種</th>
+              <th>適用規制</th>
+              <th>HVO適合ステータス</th>
+            </tr>
+          </thead>
+          <tbody id="oem-tbody">
+            <tr data-search="いすゞ ギガ フォワード エルフ isuzu">
+              <td>いすゞ自動車</td>
+              <td>ギガ／フォワード／エルフ</td>
+              <td>平成28年排出ガス規制適合車</td>
+              <td><span class="status-badge status-ok">100%適合（HVO100使用可）</span></td>
+            </tr>
+            <tr data-search="日野 プロフィア レンジャー デュトロ hino">
+              <td>日野自動車</td>
+              <td>プロフィア／レンジャー／デュトロ</td>
+              <td>平成28年排出ガス規制適合車</td>
+              <td><span class="status-badge status-ok">100%適合（HVO100使用可）</span></td>
+            </tr>
+            <tr data-search="コマツ 小松製作所 PC200 D65 油圧ショベル ブルドーザー komatsu">
+              <td>小松製作所（コマツ）</td>
+              <td>油圧ショベル PC200-11系／ブルドーザー D65系</td>
+              <td>コモンレール噴射式エンジン搭載機</td>
+              <td><span class="status-badge status-ok">公式適合承認済</span></td>
+            </tr>
+            <tr data-search="日立建機 ZAXIS ZX ザクシス hitachi">
+              <td>日立建機</td>
+              <td>ZAXISシリーズ（コモンレール式エンジン搭載機）</td>
+              <td>コモンレール噴射式エンジン搭載機</td>
+              <td><span class="status-badge status-ok">公式適合承認済</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="no-result" id="no-result">該当するメーカー・機種が見つかりませんでした。</div>
+      </div>
+    </div>
+
+    <!-- Admin -->
+    <div id="ch3-law">
+      <h2 class="section-heading">日本国内の法規制と行政手続き</h2>
+      <div class="admin-grid">
+
+        <div class="admin-card open">
+          <div class="admin-card-header" onclick="toggleCard(this)">
+            <span>🏛️</span>
+            <span class="admin-card-law">地方税法 — 軽油引取税（第144条）</span>
+            <span class="admin-card-toggle">▾</span>
+          </div>
+          <div class="admin-card-body">
+            <p>HVO100%を公道走行車両（トラック等）に使用する場合、地方税法第144条に基づき、化石軽油と同様に<span class="tax-highlight">32.1円/リットル</span>の軽油引取税が課税されます。</p>
+            <div class="section-divider"></div>
+            <p style="font-size:12px;font-weight:700;color:var(--gray-700);margin-bottom:8px;">申告手続きフロー（公道走行用途）</p>
+            <ul class="flow-list">
+              <li><span class="flow-step">1</span>管轄の都道府県税事務所への「特約業者・元売業者」としての事前申請</li>
+              <li><span class="flow-step">2</span>月次での軽油引取税の申告・納付（翌月末期限）</li>
+              <li><span class="flow-step">3</span>HVO輸入・製造者による「製造・消費の報告手続き」を別途実施</li>
+              <li><span class="flow-step">4</span>帳簿・伝票の整備（5年間保存義務）</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="admin-card">
+          <div class="admin-card-header" onclick="toggleCard(this)">
+            <span>🚒</span>
+            <span class="admin-card-law">消防法 — 危険物規制</span>
+            <span class="admin-card-toggle">▾</span>
+          </div>
+          <div class="admin-card-body">
+            <p>HVOは消防法上、化石軽油と同じ<span class="tax-highlight">第4類第2石油類（非水溶性液体）</span>に分類されます。指定数量は<strong>1,000リットル</strong>。</p>
+            <div class="section-divider"></div>
+            <p style="font-size:12px;font-weight:700;color:var(--gray-700);margin-bottom:8px;">タンク切り替え時の届出フロー</p>
+            <ul class="flow-list">
+              <li><span class="flow-step">1</span>管轄の消防署へ「危険物製造所・貯蔵所・取扱所 品名・数量・倍数変更届出書」を提出</li>
+              <li><span class="flow-step">2</span>タンク内の残液（軽油）を完全に排出・清掃</li>
+              <li><span class="flow-step">3</span>HVOを受け入れ（既存の軽油タンクをそのまま転用可能）</li>
+              <li><span class="flow-step">4</span>変更後の品名・数量を台帳に記録・更新</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- 第4章 -->
+  <!-- ══════════════════════════════════════ -->
+  <section id="ch4" class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-num">04</div>
+      <div>
+        <div class="chapter-title">サプライチェーンと地政学リスク</div>
+        <div class="chapter-subtitle">Supply Chain &amp; Geopolitical Risk</div>
+      </div>
+    </div>
+
+    <div class="summary-block">
+      <p>HVOの主原料UCO（廃食用油）は東南アジア・中国からの調達依存が続き、パーム原油をUCOと偽る「ロンダリング問題」が深刻化している。ISCC認証に基づくPoS（持続可能性証明書）の紐付けなしでは、国際基準上のGHG削減効果が認められないため、調達先の厳格なデューデリジェンスが必須。</p>
+    </div>
+
+    <div id="ch4-tabs" class="tabs-wrap">
+      <div class="tab-buttons" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" onclick="switchTab(this,'tab-raw')">原料調達</button>
+        <button class="tab-btn" role="tab" aria-selected="false" onclick="switchTab(this,'tab-cert')">認証制度</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-raw" role="tabpanel">
+        <span class="risk-label">⚠ 地政学リスク</span>
+        <h3 class="sub-heading">原料（UCO）の地政学とロンダリング問題</h3>
+        <p class="prose">
+          HVOの主原料である「UCO（Used Cooking Oil：廃食用油）」は、現在東南アジアや中国からの調達に依存している。UCOは廃棄物由来として高いGHG削減係数（デフォルト値：83%削減）が認められるため、欧州市場での需要が急増している。
+        </p>
+        <p class="prose">
+          しかし、一部地域では環境破壊が懸念される「パーム原油（未精製油）」をUCOと偽って偽装輸出する「ロンダリング問題」が深刻化している。具体的には、精製工場でパーム原油を処理した後、廃棄物として発生する副産物や、それ以前の段階でUCOに混入させる形で流通させるケースが報告されている。
+        </p>
+        <p class="prose">
+          これに対抗するため、欧州委員会は2023年以降、HVO原料の発生元まで遡る厳格なデューデリジェンス義務化を進めている。サプライヤーは原料の収集地点・数量・処理履歴を一次ソースレベルで証明しなければならず、違反が発覚した場合は再生可能エネルギーとしての算定が取り消される。
+        </p>
+        <div class="info-box">
+          <strong>日本企業へのインプリケーション：</strong> 国内でのGX報告・Scope 1削減として計上するためにも、輸入HVOの調達元証明（CoO：原産地証明 + PoS）を精査することが欠かせない。とくに中国・東南アジア経由のUCOには追加の原料証跡確認が推奨される。
+        </div>
+      </div>
+
+      <div class="tab-panel" id="tab-cert" role="tabpanel">
+        <span class="cert-label">🔖 認証制度</span>
+        <h3 class="sub-heading">国際認証（ISCC）の重要性</h3>
+        <p class="prose">
+          企業がHVOを導入してScope 1排出量を「ゼロ」として算定・報告するためには、<strong>ISCC EU</strong>または<strong>ISCC PLUS</strong>認証に準拠した「持続可能性証明書（PoS：Proof of Sustainability）」の紐付けが必須である。トレーサビリティの途切れたHVOは、国際基準上グリーン価値が認められない。
+        </p>
+        <table class="spec-table" style="margin:14px 0;">
+          <thead>
+            <tr>
+              <th>認証スキーム</th>
+              <th>対象市場</th>
+              <th>主な要件</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ISCC EU</td>
+              <td>欧州連合（RED III準拠）</td>
+              <td>原料の持続可能性基準・GHG削減計算・マスバランス管理</td>
+            </tr>
+            <tr>
+              <td>ISCC PLUS</td>
+              <td>非食品・工業用途（グローバル）</td>
+              <td>サプライチェーン全体のトレーサビリティ・社会的基準</td>
+            </tr>
+            <tr>
+              <td>RSB（持続可能なバイオマス円卓会議）</td>
+              <td>欧州・航空（SAF）</td>
+              <td>社会・環境・経済の三要素を包括的に認証</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="prose">
+          ISCCの認証チェーンにおいては、精製事業者・ブレンド事業者・物流事業者・最終需要家のすべてが「認証サイト」として登録されている必要がある。一部のプレイヤーが非認証の場合、上流から下流へのPoS発行が途絶え、最終利用者はグリーン価値を主張できなくなる。
+        </p>
+        <div class="info-box">
+          <strong>実務ポイント：</strong> 日本国内でISCCの認証サイト数はまだ限定的。サプライヤーとの契約時に「ISCC認証証書の写し + PoS発行能力」の確認を契約条項に盛り込むことが、導入企業にとって最重要デューデリジェンス事項となる。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- 第5章 -->
+  <!-- ══════════════════════════════════════ -->
+  <section id="ch5" class="chapter">
+    <div class="chapter-header">
+      <div class="chapter-num">05</div>
+      <div>
+        <div class="chapter-title">HVO重要用語辞典 ＆ FAQ</div>
+        <div class="chapter-subtitle">Glossary &amp; Frequently Asked Questions</div>
+      </div>
+    </div>
+
+    <div class="summary-block">
+      <p>HVO・EN 15940・HEFA・FAMEの定義から、OEM適合・DPF寿命延長の根拠まで、実務で頻出する専門概念を厳選定義。AIが強調スニペットとして引用しやすい一問一答形式で掲載。</p>
+    </div>
+
+    <!-- Glossary -->
+    <div id="ch5-glossary">
+      <h2 class="section-heading">用語辞典</h2>
+      <div class="glossary-grid">
+
+        <div class="glossary-card">
+          <div class="glossary-term">HVO — Hydrotreated Vegetable Oil</div>
+          <div class="glossary-def">植物油や廃食用油などの脂質原料に水素を反応させ、化石軽油とほぼ同一の化学構造（飽和炭化水素）へ精製した第2世代バイオディーゼル燃料。酸素を含まないため酸化安定性が高く、既存のディーゼルエンジンに改造なしで使用できる「ドロップイン燃料」として定義される。</div>
+        </div>
+
+        <div class="glossary-card">
+          <div class="glossary-term">EN 15940</div>
+          <div class="glossary-def">HVOやGTL（Gas-to-Liquid）など、合成または水素化処理によって製造された「パラフィン系ディーゼル燃料」に関する欧州の標準品質規格。セタン価・密度・動粘度・硫黄分・酸化安定性等の品質上限・下限値を規定し、欧州市場での流通・使用の法的根拠となる。</div>
+        </div>
+
+        <div class="glossary-card">
+          <div class="glossary-term">HEFA — Hydroprocessed Esters and Fatty Acids</div>
+          <div class="glossary-def">動植物油や廃棄油脂を水素化処理して製造される、持続可能な航空燃料（SAF）およびHVOの製造技術。HVOとHEFAは同一の化学プロセスを指し、航空用途での利用をHEFA-SAFと呼称する。現在商業スケールで最も普及したSAF製造経路。</div>
+        </div>
+
+        <div class="glossary-card">
+          <div class="glossary-term">FAME — Fatty Acid Methyl Ester</div>
+          <div class="glossary-def">廃食用油にメタノールを反応させて製造する、第1世代のバイオディーゼル（BDF）。酸素原子を分子内に含むため長期保管で酸化劣化（スラッジ化）しやすく、低温流動性にも課題がある。EN 14214として品質規格化されており、軽油へのB5〜B7混合が欧州で一般的。</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div id="ch5-faq" style="margin-top:28px;">
+      <h2 class="section-heading">よくある質問（FAQ）</h2>
+      <div class="accordion">
+
+        <div class="accordion-item open">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span class="accordion-q-label">Q</span>
+            <span class="accordion-question">HVOはいすゞや日野などの国産トラックにそのまま使えますか？</span>
+            <span class="accordion-icon">▾</span>
+          </div>
+          <div class="accordion-body">
+            <div class="answer-label">A — 回答</div>
+            <p><strong>はい、そのまま使用（ドロップイン）可能です。</strong> いすゞ（エルフ・フォワード・ギガ）、日野（デュトロ・レンジャー・プロフィア）などの平成28年排出ガス規制（ユーロ6相当）に適合した最新エンジンを搭載する商用車において、欧州規格EN 15940を満たすHVOはメーカーにより公式に適合・保証されています。特別な車両改造は一切不要です。</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span class="accordion-q-label">Q</span>
+            <span class="accordion-question">HVOを使用するとDPF（黒煙除去フィルター）の寿命が延びるというのは本当ですか？</span>
+            <span class="accordion-icon">▾</span>
+          </div>
+          <div class="accordion-body">
+            <div class="answer-label">A — 回答</div>
+            <p><strong>本当です。</strong> HVOはスス（PM）の元となる芳香族炭化水素をほぼ含まないため、燃焼時のスス発生量が化石軽油と比べて30〜35%低減します。これによりDPFにススが溜まるスピードが遅くなり、自動再生の間隔が延長されるため、フィルターの長寿命化に寄与します。</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span class="accordion-q-label">Q</span>
+            <span class="accordion-question">HVOのCO₂削減効果（GHG削減率）はどの程度ですか？</span>
+            <span class="accordion-icon">▾</span>
+          </div>
+          <div class="accordion-body">
+            <div class="answer-label">A — 回答</div>
+            <p>原料の種類によって大きく異なります。UCO（廃食用油）由来のHVOはライフサイクル評価（LCA）に基づき、化石軽油比で<strong>80〜90%のGHG削減</strong>が可能とされています。欧州のREDIIデフォルト値ではUCO由来HVOのGHG削減率は83%とされており、これはISCC認証のPoSに記載される数値の根拠となります。なお、パーム油由来の場合は削減効果が著しく低下するため、認証原料の選択が極めて重要です。</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span class="accordion-q-label">Q</span>
+            <span class="accordion-question">既存の軽油貯蔵タンクをそのままHVOに転用できますか？</span>
+            <span class="accordion-icon">▾</span>
+          </div>
+          <div class="accordion-body">
+            <div class="answer-label">A — 回答</div>
+            <p><strong>はい、タンク本体の改造は不要です。</strong> HVOは消防法上、化石軽油と同じ第4類第2石油類（非水溶性液体）に分類されるため、既存の軽油タンク・配管・給油ポンプがそのまま使用できます。ただし、切り替えに際しては管轄消防署への「品名・数量・倍数変更届出書」の提出が法的に必要です。また、切り替え前にタンク内の軽油を完全に排出・清掃することで、残液による品質希釈を防止することが推奨されます。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  </div><!-- /content -->
+</main>
+
+<button id="scrollTop" aria-label="ページトップへ戻る" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// ── Sidebar active nav ──
+const navLinks = document.querySelectorAll('.nav-link');
+const sections = document.querySelectorAll('section[id], div[id]');
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const id = e.target.id;
+      navLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+      });
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px' });
+
+sections.forEach(s => observer.observe(s));
+
+// ── Scroll top ──
+const scrollTopBtn = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+});
+
+// ── Mobile sidebar ──
+const sidebarToggle = document.getElementById('sidebar-toggle');
+const sidebar = document.getElementById('sidebar');
+sidebarToggle.addEventListener('click', () => sidebar.classList.toggle('open'));
+document.getElementById('main').addEventListener('click', () => sidebar.classList.remove('open'));
+
+// ── OEM search ──
+const oemSearch = document.getElementById('oem-search');
+const oemRows = document.querySelectorAll('#oem-tbody tr');
+const noResult = document.getElementById('no-result');
+const oemTable = document.getElementById('oem-table');
+
+oemSearch.addEventListener('input', () => {
+  const q = oemSearch.value.trim().toLowerCase();
+  let visible = 0;
+  oemRows.forEach(row => {
+    const text = (row.dataset.search + ' ' + row.textContent).toLowerCase();
+    const show = !q || text.includes(q);
+    row.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+  noResult.style.display = visible === 0 ? 'block' : 'none';
+  oemTable.style.display = visible === 0 ? 'none' : '';
+});
+
+// ── Admin card toggle ──
+function toggleCard(header) {
+  header.parentElement.classList.toggle('open');
+}
+
+// ── Tab switch ──
+function switchTab(btn, panelId) {
+  btn.closest('.tabs-wrap').querySelectorAll('.tab-btn').forEach(b => {
+    b.classList.remove('active');
+    b.setAttribute('aria-selected', 'false');
+  });
+  btn.classList.add('active');
+  btn.setAttribute('aria-selected', 'true');
+  btn.closest('.tabs-wrap').querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.getElementById(panelId).classList.add('active');
+}
+
+// ── Accordion ──
+function toggleAccordion(header) {
+  header.parentElement.classList.toggle('open');
+}
+</script>
+</body>
+</html>
